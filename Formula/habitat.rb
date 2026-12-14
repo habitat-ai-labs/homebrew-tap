@@ -3,28 +3,28 @@
 class Habitat < Formula
   desc "Runtime for AI agents that outlive their machines"
   homepage "https://habitat-ai-labs.github.io/habitat/"
-  version "0.5.0"
+  version "0.5.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.0/habitat-aarch64-apple-darwin.tar.gz"
-      sha256 "6a932aff41b63940c6c67744d9484f3634bbcac3e94d8e5bcb969919d591f110"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.1/habitat-aarch64-apple-darwin.tar.gz"
+      sha256 "64741371bac380c5227f087d4422bdc8413185b312037b452e75151b6e3d77ff"
     end
     on_intel do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.0/habitat-x86_64-apple-darwin.tar.gz"
-      sha256 "162a25290ecd4ee2c1c60fe38a49320c3a7e63ae1f1f72499176939faaf78735"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.1/habitat-x86_64-apple-darwin.tar.gz"
+      sha256 "966309f2fe67a15fd5857598278974af765cabcd021843c7b2b31d458ee5fd4d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.0/habitat-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "00df0f903f1b7bfe7c7a158a90b8f366d94d27b7235b636460c2bbd686d2398e"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.1/habitat-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3f24d1106d3f2ac2fbe48608a81e3e6f2124e7041b54b15afd2cac02c2c72f23"
     end
     on_intel do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.0/habitat-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b5caca31d8d35a1204ac76d3ea277f326d7c92ad0ca448f29863659a24ebcd84"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.5.1/habitat-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "156b593ea1d6f6d13405a11c94ba795983931c5b69493f6cc1d282755c0a6468"
     end
   end
 
@@ -45,4 +45,3 @@ class Habitat < Formula
     assert_match version.to_s, shell_output("#{bin}/habitat --version")
   end
 end
-
