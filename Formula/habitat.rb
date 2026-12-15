@@ -3,28 +3,28 @@
 class Habitat < Formula
   desc "Runtime for AI agents that outlive their machines"
   homepage "https://habitat-ai-labs.github.io/habitat/"
-  version "0.7.0"
+  version "0.7.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.0/habitat-aarch64-apple-darwin.tar.gz"
-      sha256 "8bd30bc8a6c07995f9303b17a09cd4105f39acd238a4c937dc1b2c88002449bb"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.1/habitat-aarch64-apple-darwin.tar.gz"
+      sha256 "9072a2c0a19d7c2201dc5a2a4ddaea1790c9110421e5916dbb02c9f93c78131b"
     end
     on_intel do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.0/habitat-x86_64-apple-darwin.tar.gz"
-      sha256 "0745a8d225e87ebe02f9f2961515d28233a61b4d5a3817e2079a5e7dac852ac5"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.1/habitat-x86_64-apple-darwin.tar.gz"
+      sha256 "f5220891d3fc7c3de5237b371c5bbee145878e77d26679132f78b3ecc7ebc0de"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.0/habitat-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d54f33729d134d133cb234a718e50336a3c1092f31e167bc77d7f99d55a6f288"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.1/habitat-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ba46666cfa2baa42bfa7046c11059f1e2f90e1489c933438b2a7557527945ed0"
     end
     on_intel do
-      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.0/habitat-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "89ca34e4368b235bc77e6fec2cdaed0100201f1f12817d1d7501836f2e144c32"
+      url "https://github.com/habitat-ai-labs/habitat/releases/download/v0.7.1/habitat-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1fa5f785b693b85fdda489784d565a7d8e7e8c1af5a9e65238f7a2b7000a586e"
     end
   end
 
